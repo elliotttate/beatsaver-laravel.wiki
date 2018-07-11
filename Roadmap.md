@@ -1,5 +1,3 @@
-## Roadmap
-
 - layout overhaul
 - song tagging
 - song rating depending on difficulties included (highlight songs with more than just expert/+ difficulty) 
