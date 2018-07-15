@@ -1,3 +1,5 @@
+## Planned / Future features
+
 - layout overhaul
 - song tagging
 - song rating depending on difficulties included (highlight songs with more than just expert/+ difficulty) 
@@ -5,6 +7,8 @@
 - scoresaber.com integration for uploaded songs (or more) 
 - ability to link preview videos for songs
 - add songs to favorites
+- cleanup uploaded zip archives
+- work in progress flag for songs
 
 ### Please note:
 Items on the roadmap are ideas I came across while using the original beatsaver. 
