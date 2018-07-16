@@ -1,6 +1,7 @@
 ## Planned features
 
 ### improvements
+- cache the top 100 of each list in order to improve stability
 - add songs to favourites
 - download queues (select songs via website and have the ingame downloader load them on next start)
 - ability to link preview videos for songs
