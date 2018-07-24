@@ -2,6 +2,7 @@ Base requirements:
 
 * PHP >=7.1
 * MariaDB >=10.2, MySQL 5.7
+* php.ini : upload_max_filesize = 16M
 
 Install dependencies:
 
